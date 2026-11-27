@@ -10,7 +10,7 @@ Pay-per-delivered-row structured web intelligence for AI agents and developers o
 No accounts, no API keys, no monthly subscriptions, and **zero charge on empty results or errors**.
 
 - **Gateway & Interactive Docs**: [https://x402.opendata.best](https://x402.opendata.best)
-- **Full Catalog (89 Public Sources / 156 Endpoints / 14 Categories)**: [CATALOG.md](CATALOG.md)
+- **Full Catalog (99 Public Sources / 172 Endpoints / 15 Categories)**: [CATALOG.md](CATALOG.md)
 - **Glama Verified Connector**: [best.opendata.x402/web-intelligence](https://glama.ai/mcp/connectors/best.opendata.x402/web-intelligence)
 - **Machine-Readable Discovery**: [`/.well-known/x402`](https://x402.opendata.best/.well-known/x402) · [`/llms.txt`](https://x402.opendata.best/llms.txt) · [`/openapi.json`](https://x402.opendata.best/openapi.json)
 
@@ -28,9 +28,9 @@ No accounts, no API keys, no monthly subscriptions, and **zero charge on empty r
 
 ---
 
-## Public Data Catalog Overview (14 Categories)
+## Public Data Catalog Overview (15 Categories)
 
-Pricing is denominated in USDC on Base (`eip155:8453`). See [CATALOG.md](CATALOG.md) for all **89 public sources and 156 endpoints** with exact REST paths, MCP tool names, and OpenAPI links.
+Pricing is denominated in USDC on Base (`eip155:8453`). See [CATALOG.md](CATALOG.md) for all **99 public sources and 172 endpoints** with exact REST paths, MCP tool names, and OpenAPI links.
 
 | Category | Public Sources | Endpoints | Price / Row | Representative Sources |
 |---|---:|---:|---|---|
@@ -39,15 +39,16 @@ Pricing is denominated in USDC on Base (`eip155:8453`). See [CATALOG.md](CATALOG
 | [News, Media](CATALOG.md#news-media) | 1 | 3 | `$0.0020` | `hackernews-com` (feeds, items, keyword search) |
 | [Finance](CATALOG.md#finance) | 1 | 3 | `$0.0020` | `polymarket-com` (events, markets, search) |
 | [Mapping](CATALOG.md#mapping) | 1 | 1 | `$0.0030` | `google-maps-scraper` (US places, addresses, phones, ratings) |
-| [Jobs](CATALOG.md#jobs) | 4 | 11 | `$0.0030` | `upwork-com`, `freelancer-com`, `seek-com`, `bayt-com` |
-| [Business](CATALOG.md#business) | 11 | 18 | `$0.0030` | `thomasnet-com`, `europages-com`, `xometry-com`, `fiverr-com`, `angi-com` |
-| [eCommerce](CATALOG.md#ecommerce) | 18 | 49 | `$0.0030` | `walmart-com`, `costco-com`, `alibaba-1688-com`, `faire-com`, `coupang-com`, `rakuten-com`, `shopee-com` |
-| [Travel](CATALOG.md#travel) | 7 | 7 | `$0.0050` | `booking-com`, `expedia-com`, `agoda-com`, `skyscanner-net`, `trip-com`, `tripadvisor-com` |
+| [Jobs](CATALOG.md#jobs) | 6 | 15 | `$0.0030` | `indeed-com`, `glassdoor-com`, `upwork-com`, `freelancer-com`, `seek-com`, `bayt-com` |
+| [Business](CATALOG.md#business) | 12 | 18 | `$0.0030` | `yelp-com`, `thomasnet-com`, `europages-com`, `xometry-com`, `fiverr-com`, `angi-com` |
+| [eCommerce](CATALOG.md#ecommerce) | 21 | 56 | `$0.0030` | `amazon-com`, `ebay-com`, `etsy-com`, `walmart-com`, `costco-com`, `alibaba-1688-com`, `faire-com`, `coupang-com`, `rakuten-com`, `shopee-com` |
+| [Travel](CATALOG.md#travel) | 8 | 8 | `$0.0050` | `airbnb-com`, `booking-com`, `expedia-com`, `agoda-com`, `skyscanner-net`, `trip-com`, `tripadvisor-com` |
 | [Food](CATALOG.md#food) | 9 | 22 | `$0.0030` | `doordash-com`, `ubereats-com`, `instacart-com`, `deliveroo-com`, `wolt-com`, `grab-com` |
 | [Events](CATALOG.md#events) | 4 | 6 | `$0.0030` | `ticketmaster-com`, `stubhub-com`, `seatgeek-com`, `axs-com` |
 | [Data & Real Estate](CATALOG.md#data) | 29 | 33 | `$0.0020–$0.0030` | `us-permits-licenses` (`$0.0020`), `zillow-com`, `realtor-com`, `rightmove-com`, `apps-apple-com`, `play-google-com` |
 | [Movies](CATALOG.md#movies) | 1 | 1 | `$0.0030` | `imdb-com` |
 | [Entertainment](CATALOG.md#entertainment) | 1 | 1 | `$0.0030` | `douban-com` |
+| [Social](CATALOG.md#social) | 3 | 3 | `$0.0030` | `reddit-com`, `telegram-com`, `nextdoor-com` |
 
 ---
 
@@ -276,7 +277,7 @@ EVM_PRIVATE_KEY=0x... python3 examples/scenarios/ai_research_radar.py --topic "x
 
 ```
 .
-├── CATALOG.md                       # Full 89-source / 156-endpoint public catalog
+├── CATALOG.md                       # Full 99-source / 172-endpoint public catalog
 ├── glama.json                       # Glama MCP server maintainer metadata
 ├── configs/                         # Copy-paste configs for Cursor, Claude Code, VS Code, Site-Scoped MCP
 ├── examples/

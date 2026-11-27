@@ -1,6 +1,6 @@
 # OpenData Best x402 & MCP Public Data Catalog
 
-Verified snapshot of **89 public data sources** (156 endpoints) across **14 categories** on `https://x402.opendata.best`.
+Verified snapshot of **99 public data sources** (172 endpoints) across **15 categories** on `https://x402.opendata.best`.
 
 - **Payment**: x402 v2 on Base (`eip155:8453`, USDC) — supports `upto` (Permit2, billed per delivered row) and `exact` (EIP-3009).
 - **Zero-risk billing**: `404 no_results` (0 rows), `422 invalid_input`, `502 upstream_failed`, and `504 upstream_timeout` are never charged (`"charged": false`).
@@ -16,15 +16,16 @@ Verified snapshot of **89 public data sources** (156 endpoints) across **14 cate
 | [News, Media](#news-media) | 1 | 3 | $0.0020 |
 | [Finance](#finance) | 1 | 3 | $0.0020 |
 | [Mapping](#mapping) | 1 | 1 | $0.0030 |
-| [Jobs](#jobs) | 4 | 11 | $0.0030 |
-| [Business](#business) | 11 | 17 | $0.0030 |
-| [eCommerce](#ecommerce) | 18 | 49 | $0.0030 |
-| [Travel](#travel) | 7 | 7 | $0.0050 |
+| [Jobs](#jobs) | 6 | 15 | $0.0030 |
+| [Business](#business) | 12 | 18 | $0.0030 |
+| [eCommerce](#ecommerce) | 21 | 56 | $0.0030 |
+| [Travel](#travel) | 8 | 8 | $0.0050 |
 | [Food](#food) | 9 | 22 | $0.0030 |
 | [Events](#events) | 4 | 6 | $0.0030 |
 | [Data](#data) | 29 | 33 | $0.0020–$0.0030 |
 | [Movies](#movies) | 1 | 1 | $0.0030 |
 | [Entertainment](#entertainment) | 1 | 1 | $0.0030 |
+| [Social](#social) | 3 | 3 | $0.0030 |
 
 ## Tools
 
@@ -62,6 +63,8 @@ Verified snapshot of **89 public data sources** (156 endpoints) across **14 cate
 |---|---|---:|---|---|---|
 | Bayt Middle East Jobs and Companies | `bayt-com` | $0.0030 | `POST /s/bayt-com/v1/companies`, `POST /s/bayt-com/v1/job-details`, `POST /s/bayt-com/v1/search` | `bayt_com__companies`, `bayt_com__job_details`, `bayt_com__search` | [spec](https://x402.opendata.best/s/bayt-com/openapi.json) |
 | Freelancer Jobs Profiles and Contests | `freelancer-com` | $0.0030 | `POST /s/freelancer-com/v1/contests`, `POST /s/freelancer-com/v1/freelancers`, `POST /s/freelancer-com/v1/search` | `freelancer_com__contests`, `freelancer_com__freelancers`, `freelancer_com__search` | [spec](https://x402.opendata.best/s/freelancer-com/openapi.json) |
+| Glassdoor Jobs Reviews and Salaries | `glassdoor-com` | $0.0030 | `POST /s/glassdoor-com/v1/employers`, `POST /s/glassdoor-com/v1/search` | `glassdoor_com__employers`, `glassdoor_com__search` | [spec](https://x402.opendata.best/s/glassdoor-com/openapi.json) |
+| Indeed Global Job Search | `indeed-com` | $0.0030 | `POST /s/indeed-com/v1/browse`, `POST /s/indeed-com/v1/search` | `indeed_com__browse`, `indeed_com__search` | [spec](https://x402.opendata.best/s/indeed-com/openapi.json) |
 | SEEK Jobs Reviews and Salaries | `seek-com` | $0.0030 | `POST /s/seek-com/v1/employers`, `POST /s/seek-com/v1/search` | `seek_com__employers`, `seek_com__search` | [spec](https://x402.opendata.best/s/seek-com/openapi.json) |
 | Upwork Jobs Freelancers and Services | `upwork-com` | $0.0030 | `POST /s/upwork-com/v1/freelancers`, `POST /s/upwork-com/v1/search`, `POST /s/upwork-com/v1/services` | `upwork_com__freelancers`, `upwork_com__search`, `upwork_com__services` | [spec](https://x402.opendata.best/s/upwork-com/openapi.json) |
 
@@ -80,17 +83,21 @@ Verified snapshot of **89 public data sources** (156 endpoints) across **14 cate
 | TaskRabbit Taskers and Services Data | `taskrabbit-com` | $0.0030 | `POST /s/taskrabbit-com/v1/search` | `taskrabbit_com__search` | [spec](https://x402.opendata.best/s/taskrabbit-com/openapi.json) |
 | Thomasnet US Industrial Suppliers | `thomasnet-com` | $0.0030 | `POST /s/thomasnet-com/v1/companies`, `POST /s/thomasnet-com/v1/search` | `thomasnet_com__companies`, `thomasnet_com__search` | [spec](https://x402.opendata.best/s/thomasnet-com/openapi.json) |
 | Xometry Manufacturing Capabilities and Materials | `xometry-com` | $0.0030 | `POST /s/xometry-com/v1/capabilities`, `POST /s/xometry-com/v1/case-studies`, `POST /s/xometry-com/v1/materials` | `xometry_com__capabilities`, `xometry_com__case_studies`, `xometry_com__materials` | [spec](https://x402.opendata.best/s/xometry-com/openapi.json) |
+| Yelp Local Businesses and Reviews Data | `yelp-com` | $0.0030 | `POST /s/yelp-com/v1/search` | `yelp_com__search` | [spec](https://x402.opendata.best/s/yelp-com/openapi.json) |
 
 ## eCommerce
 
 | Source | Slug | Price / Row | REST Endpoints | MCP Tools | OpenAPI |
 |---|---|---:|---|---|---|
 | 1688 Global Wholesale and Suppliers | `alibaba-1688-com` | $0.0030 | `POST /s/alibaba-1688-com/v1/products`, `POST /s/alibaba-1688-com/v1/search`, `POST /s/alibaba-1688-com/v1/suppliers` | `alibaba_1688_com__products`, `alibaba_1688_com__search`, `alibaba_1688_com__suppliers` | [spec](https://x402.opendata.best/s/alibaba-1688-com/openapi.json) |
+| Amazon Products Search and Best Sellers | `amazon-com` | $0.0030 | `POST /s/amazon-com/v1/products`, `POST /s/amazon-com/v1/search` | `amazon_com__products`, `amazon_com__search` | [spec](https://x402.opendata.best/s/amazon-com/openapi.json) |
 | ASOS Fashion Products Prices and Stock | `asos-com` | $0.0030 | `POST /s/asos-com/v1/products`, `POST /s/asos-com/v1/search` | `asos_com__products`, `asos_com__search` | [spec](https://x402.opendata.best/s/asos-com/openapi.json) |
 | Cdiscount France Products and Offers | `cdiscount-com` | $0.0030 | `POST /s/cdiscount-com/v1/products`, `POST /s/cdiscount-com/v1/search`, `POST /s/cdiscount-com/v1/sellers` | `cdiscount_com__products`, `cdiscount_com__search`, `cdiscount_com__sellers` | [spec](https://x402.opendata.best/s/cdiscount-com/openapi.json) |
 | Costco Products Prices and Warehouses | `costco-com` | $0.0030 | `POST /s/costco-com/v1/products`, `POST /s/costco-com/v1/search`, `POST /s/costco-com/v1/warehouses` | `costco_com__products`, `costco_com__search`, `costco_com__warehouses` | [spec](https://x402.opendata.best/s/costco-com/openapi.json) |
 | Coupang Korea Products and Sellers | `coupang-com` | $0.0030 | `POST /s/coupang-com/v1/products`, `POST /s/coupang-com/v1/search`, `POST /s/coupang-com/v1/sellers` | `coupang_com__products`, `coupang_com__search`, `coupang_com__sellers` | [spec](https://x402.opendata.best/s/coupang-com/openapi.json) |
 | DHgate Wholesale Products and Sellers | `dhgate-com` | $0.0030 | `POST /s/dhgate-com/v1/products`, `POST /s/dhgate-com/v1/search`, `POST /s/dhgate-com/v1/stores` | `dhgate_com__products`, `dhgate_com__search`, `dhgate_com__stores` | [spec](https://x402.opendata.best/s/dhgate-com/openapi.json) |
+| eBay Global Listings Prices and Sellers | `ebay-com` | $0.0030 | `POST /s/ebay-com/v1/search`, `POST /s/ebay-com/v1/sellers` | `ebay_com__search`, `ebay_com__sellers` | [spec](https://x402.opendata.best/s/ebay-com/openapi.json) |
+| Etsy Listings Shops and Reviews | `etsy-com` | $0.0030 | `POST /s/etsy-com/v1/listings`, `POST /s/etsy-com/v1/search`, `POST /s/etsy-com/v1/shops` | `etsy_com__listings`, `etsy_com__search`, `etsy_com__shops` | [spec](https://x402.opendata.best/s/etsy-com/openapi.json) |
 | Faire Wholesale Brands and Products | `faire-com` | $0.0030 | `POST /s/faire-com/v1/brands`, `POST /s/faire-com/v1/products`, `POST /s/faire-com/v1/search` | `faire_com__brands`, `faire_com__products`, `faire_com__search` | [spec](https://x402.opendata.best/s/faire-com/openapi.json) |
 | Global Sources B2B Products and Suppliers | `globalsources-com` | $0.0030 | `POST /s/globalsources-com/v1/products`, `POST /s/globalsources-com/v1/search`, `POST /s/globalsources-com/v1/suppliers` | `globalsources_com__products`, `globalsources_com__search`, `globalsources_com__suppliers` | [spec](https://x402.opendata.best/s/globalsources-com/openapi.json) |
 | Lazada Southeast Asia Products and Shops | `lazada-com` | $0.0030 | `POST /s/lazada-com/v1/search`, `POST /s/lazada-com/v1/shops` | `lazada_com__search`, `lazada_com__shops` | [spec](https://x402.opendata.best/s/lazada-com/openapi.json) |
@@ -109,6 +116,7 @@ Verified snapshot of **89 public data sources** (156 endpoints) across **14 cate
 | Source | Slug | Price / Row | REST Endpoints | MCP Tools | OpenAPI |
 |---|---|---:|---|---|---|
 | Agoda Hotels Prices Rooms and Reviews Data | `agoda-com` | $0.0050 | `POST /s/agoda-com/v1/search` | `agoda_com__search` | [spec](https://x402.opendata.best/s/agoda-com/openapi.json) |
+| Airbnb Stays Listings Prices and Reviews Data | `airbnb-com` | $0.0050 | `POST /s/airbnb-com/v1/search` | `airbnb_com__search` | [spec](https://x402.opendata.best/s/airbnb-com/openapi.json) |
 | Booking.com Hotels Prices and Availability Data | `booking-com` | $0.0050 | `POST /s/booking-com/v1/search` | `booking_com__search` | [spec](https://x402.opendata.best/s/booking-com/openapi.json) |
 | Despegar Latin America Hotels and Flights Data | `despegar-com` | $0.0050 | `POST /s/despegar-com/v1/search` | `despegar_com__search` | [spec](https://x402.opendata.best/s/despegar-com/openapi.json) |
 | Expedia Hotels Flights Cars and Activities Data | `expedia-com` | $0.0050 | `POST /s/expedia-com/v1/search` | `expedia_com__search` | [spec](https://x402.opendata.best/s/expedia-com/openapi.json) |
@@ -184,3 +192,11 @@ Verified snapshot of **89 public data sources** (156 endpoints) across **14 cate
 | Source | Slug | Price / Row | REST Endpoints | MCP Tools | OpenAPI |
 |---|---|---:|---|---|---|
 | Douban Movies Books and Community Data | `douban-com` | $0.0030 | `POST /s/douban-com/v1/search` | `douban_com__search` | [spec](https://x402.opendata.best/s/douban-com/openapi.json) |
+
+## Social
+
+| Source | Slug | Price / Row | REST Endpoints | MCP Tools | OpenAPI |
+|---|---|---:|---|---|---|
+| Nextdoor Neighborhoods and Businesses Data | `nextdoor-com` | $0.0030 | `POST /s/nextdoor-com/v1/search` | `nextdoor_com__search` | [spec](https://x402.opendata.best/s/nextdoor-com/openapi.json) |
+| Reddit Posts Comments and Subreddits Data | `reddit-com` | $0.0030 | `POST /s/reddit-com/v1/search` | `reddit_com__search` | [spec](https://x402.opendata.best/s/reddit-com/openapi.json) |
+| Telegram Public Channels and Posts Data | `telegram-com` | $0.0030 | `POST /s/telegram-com/v1/search` | `telegram_com__search` | [spec](https://x402.opendata.best/s/telegram-com/openapi.json) |

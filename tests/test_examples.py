@@ -19,8 +19,10 @@ import prediction_market_brief  # noqa: E402
 import probe  # noqa: E402
 
 
-CAUTION_AND_REDLINE_SLUGS = {
-    # commercial_caution (direct-only on x402.opendata.best, omitted from public directory showcase)
+REDLINE_SLUGS = {"linkedin-com", "facebook-com", "tiktok-com", "youtube-com", "bet365-com"}
+
+# commercial_caution sites are approved for public listing alongside every other fleet site.
+APPROVED_CAUTION_SLUGS = {
     "amazon-com",
     "ebay-com",
     "airbnb-com",
@@ -30,13 +32,6 @@ CAUTION_AND_REDLINE_SLUGS = {
     "telegram-com",
     "yelp-com",
     "nextdoor-com",
-    # redline_excluded
-    "linkedin-com",
-    "facebook-com",
-    "tiktok-com",
-    "youtube-com",
-    "bet365-com",
-    # known 504 excluded from showcase
     "etsy-com",
 }
 
@@ -51,11 +46,14 @@ def test_glama_and_mcp_configs_valid_json() -> None:
         assert isinstance(cfg, dict) and cfg
 
 
-def test_public_docs_exclude_caution_and_redline_slugs() -> None:
+def test_public_docs_exclude_redline_and_list_approved_sites() -> None:
     for doc_name in ("README.md", "CATALOG.md"):
         text = (ROOT / doc_name).read_text(encoding="utf-8")
-        for slug in CAUTION_AND_REDLINE_SLUGS:
-            assert slug not in text, f"Unexpected excluded slug {slug!r} found in {doc_name}"
+        for slug in REDLINE_SLUGS:
+            assert slug not in text, f"Unexpected redline slug {slug!r} found in {doc_name}"
+    catalog = (ROOT / "CATALOG.md").read_text(encoding="utf-8")
+    for slug in APPROVED_CAUTION_SLUGS:
+        assert f"`{slug}`" in catalog, f"Approved slug {slug!r} missing from CATALOG.md"
 
 
 def test_docs_code_blocks_have_no_markdown_links() -> None:
