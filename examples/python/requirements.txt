@@ -1,0 +1,4 @@
+x402[httpx]>=2.29.0
+eth-account>=0.13.0
+httpx>=0.27.0
+python-dotenv>=1.0.1

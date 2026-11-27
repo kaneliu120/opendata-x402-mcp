@@ -1,0 +1,20 @@
+{
+  "mcpServers": {
+    "opendata-github": {
+      "type": "http",
+      "url": "https://x402.opendata.best/s/github-com/mcp"
+    },
+    "opendata-hackernews": {
+      "type": "http",
+      "url": "https://x402.opendata.best/s/hackernews-com/mcp"
+    },
+    "opendata-polymarket": {
+      "type": "http",
+      "url": "https://x402.opendata.best/s/polymarket-com/mcp"
+    },
+    "opendata-us-permits": {
+      "type": "http",
+      "url": "https://x402.opendata.best/s/us-permits-licenses/mcp"
+    }
+  }
+}

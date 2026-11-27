@@ -1,0 +1,8 @@
+{
+  "servers": {
+    "opendata-best-x402": {
+      "type": "http",
+      "url": "https://x402.opendata.best/mcp"
+    }
+  }
+}
