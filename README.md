@@ -1,11 +1,11 @@
 # OpenData Best — x402 v2 & Remote MCP Web Intelligence
 
 [![OpenData Best Web Intelligence (x402 USDC) MCP connector – tool definition quality and endpoint health on Glama](https://glama.ai/mcp/connectors/best.opendata.x402/web-intelligence/badges/score.svg)](https://glama.ai/mcp/connectors/best.opendata.x402/web-intelligence)
-[![Protocol: x402 v2 (Base USDC)](https://img.shields.io/badge/x402-v2%20Base%20USDC-0052FF.svg)](https://x402.opendata.best/.well-known/x402)
+[![Protocol: x402 v2 (USDC on Base, Solana and more)](https://img.shields.io/badge/x402-v2%20USDC%20Base%20%7C%20Solana-0052FF.svg)](https://x402.opendata.best/.well-known/x402)
 [![MCP: 2026-07-28 & 2025-06-18](https://img.shields.io/badge/MCP-Streamable%20HTTP-10B981.svg)](https://x402.opendata.best/mcp)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
-Pay-per-delivered-row structured web intelligence for AI agents and developers over **HTTP (`x402 v2` on Base USDC)** and **Remote MCP (Stateless Streamable HTTP)**.
+Pay-per-delivered-row structured web intelligence for AI agents and developers over **HTTP (`x402 v2`, USDC on Base, Solana, Polygon, Arbitrum, Monad and World Chain)** and **Remote MCP (Stateless Streamable HTTP)**.
 
 No accounts, no API keys, no monthly subscriptions, and **zero charge on empty results or errors**.
 
@@ -21,6 +21,7 @@ No accounts, no API keys, no monthly subscriptions, and **zero charge on empty r
 | Feature | Details |
 |---|---|
 | **Pay-per-delivered-row (`upto`)** | Authorizes a maximum budget via Permit2 and settles **only for rows actually returned** (`$0.0020–$0.0050` USDC/row on Base `eip155:8453`). Also supports fixed-quote `exact` (EIP-3009). |
+| **Six settlement networks** | The same 402 quote offers USDC on Base, Polygon, Arbitrum, Monad and World Chain (`exact` and `upto`) and Solana mainnet (`exact`), all settled through the Coinbase CDP facilitator. |
 | **Zero-risk error guarantee** | Empty results (`404 no_results`), invalid parameters (`422`), upstream errors (`502`), and timeouts (`504`) are **never charged** (`"charged": false`). |
 | **Dual-generation Stateless MCP** | Supports both MCP `2026-07-28` (`server/discover`, `Mcp-Method` headers) and legacy `2025-06-18` (`initialize` / `tools/list`) with no sticky session required. |
 | **Site-scoped MCP endpoints** | Connect the full gateway at `/mcp`, or scope to a single source at `/s/{slug}/mcp` (for example `/s/github-com/mcp`) to keep agent tool context small. |
@@ -30,7 +31,7 @@ No accounts, no API keys, no monthly subscriptions, and **zero charge on empty r
 
 ## Public Data Catalog Overview (15 Categories)
 
-Pricing is denominated in USDC on Base (`eip155:8453`). See [CATALOG.md](CATALOG.md) for all **99 public sources and 172 endpoints** with exact REST paths, MCP tool names, and OpenAPI links.
+Pricing is denominated in USDC and is the same on every supported network. See [CATALOG.md](CATALOG.md) for all **99 public sources and 172 endpoints** with exact REST paths, MCP tool names, and OpenAPI links.
 
 | Category | Public Sources | Endpoints | Price / Row | Representative Sources |
 |---|---:|---:|---|---|
