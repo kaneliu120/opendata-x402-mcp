@@ -1,0 +1,42 @@
+{
+  "type": "https://eips.ethereum.org/EIPS/eip-8004#registration-v1",
+  "name": "OpenData Best Web Data",
+  "description": "Pay-per-row web data for AI agents: 99 public sites and 172 endpoints (hotels, flights, marketplaces, maps, jobs, property, food delivery, events, reviews) returned as structured JSON rows. Pay per delivered row in USDC over x402 on Solana, Base, Polygon, Arbitrum, Monad or World Chain; empty results, errors and timeouts are not charged. Also available as tools over a stateless MCP server.",
+  "image": "https://raw.githubusercontent.com/kaneliu120/opendata-x402-mcp/main/agent/logo.png",
+  "services": [
+    {
+      "name": "MCP",
+      "endpoint": "https://x402.opendata.best/mcp"
+    },
+    {
+      "name": "web",
+      "endpoint": "https://x402.opendata.best"
+    },
+    {
+      "name": "OpenAPI",
+      "endpoint": "https://x402.opendata.best/openapi.json"
+    },
+    {
+      "name": "x402",
+      "endpoint": "https://x402.opendata.best/.well-known/x402"
+    },
+    {
+      "name": "OASF",
+      "endpoint": "https://github.com/agntcy/oasf/",
+      "version": "v0.8.0",
+      "skills": [
+        "natural_language_processing/information_retrieval_synthesis/search",
+        "natural_language_processing/information_retrieval_synthesis/fact_extraction",
+        "tool_interaction/api_schema_understanding"
+      ],
+      "domains": [
+        "retail_and_ecommerce/online_retail",
+        "hospitality_and_tourism/travel_services",
+        "real_estate/real_estate",
+        "technology/data_science/big_data"
+      ]
+    }
+  ],
+  "active": true,
+  "x402Support": true
+}
