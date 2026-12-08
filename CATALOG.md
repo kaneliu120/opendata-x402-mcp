@@ -1,4 +1,4 @@
-# OpenData Best x402 & MCP Public Data Catalog
+# OpenData Shop x402 & MCP Public Data Catalog
 
 Verified snapshot of **99 public data sources** (172 endpoints) across **15 categories** on `https://x402.opendata.best`.
 
