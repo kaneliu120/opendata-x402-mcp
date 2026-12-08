@@ -1,6 +1,6 @@
 # OpenData Shop — x402 v2 & Remote MCP Web Intelligence
 
-[![OpenData Best Web Intelligence (x402 USDC) MCP connector – tool definition quality and endpoint health on Glama](https://glama.ai/mcp/connectors/best.opendata.x402/web-intelligence/badges/score.svg)](https://glama.ai/mcp/connectors/best.opendata.x402/web-intelligence)
+[![OpenData Shop Web Intelligence (x402 USDC) MCP connector – tool definition quality and endpoint health on Glama](https://glama.ai/mcp/connectors/best.opendata.x402/web-intelligence/badges/score.svg)](https://glama.ai/mcp/connectors/best.opendata.x402/web-intelligence)
 [![Protocol: x402 v2 (USDC on Base, Solana and more)](https://img.shields.io/badge/x402-v2%20USDC%20Base%20%7C%20Solana-0052FF.svg)](https://x402.opendata.best/.well-known/x402)
 [![MCP: 2026-07-28 & 2025-06-18](https://img.shields.io/badge/MCP-Streamable%20HTTP-10B981.svg)](https://x402.opendata.best/mcp)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
@@ -9,6 +9,7 @@ Pay-per-delivered-row structured web intelligence for AI agents and developers o
 
 No accounts, no API keys, no monthly subscriptions, and **zero charge on empty results or errors**.
 
+- **OpenData Shop (catalog, samples, account)**: [https://shop.opendata.best](https://shop.opendata.best)
 - **Gateway & Interactive Docs**: [https://x402.opendata.best](https://x402.opendata.best)
 - **Full Catalog (99 Public Sources / 172 Endpoints / 15 Categories)**: [CATALOG.md](CATALOG.md)
 - **Glama Verified Connector**: [best.opendata.x402/web-intelligence](https://glama.ai/mcp/connectors/best.opendata.x402/web-intelligence)
