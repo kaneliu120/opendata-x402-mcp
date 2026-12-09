@@ -2,6 +2,8 @@
 
 Verified snapshot of **99 public data sources** (172 endpoints) across **15 categories** on `https://x402.opendata.best`.
 
+> This is an older snapshot. The live server now has 170 sources and 298 paid endpoints; the current list is in [opendata-best-web-data-mcp](https://github.com/kaneliu120/opendata-best-web-data-mcp#catalog).
+
 - **Payment**: x402 v2 on Base (`eip155:8453`, USDC) — supports `upto` (Permit2, billed per delivered row) and `exact` (EIP-3009).
 - **Zero-risk billing**: `404 no_results` (0 rows), `422 invalid_input`, `502 upstream_failed`, and `504 upstream_timeout` are never charged (`"charged": false`).
 - **Live machine-readable specs**: [`/llms.txt`](https://x402.opendata.best/llms.txt) · [`/.well-known/x402`](https://x402.opendata.best/.well-known/x402) · [`/openapi.json`](https://x402.opendata.best/openapi.json)

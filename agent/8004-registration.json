@@ -1,7 +1,7 @@
 {
   "type": "https://eips.ethereum.org/EIPS/eip-8004#registration-v1",
-  "name": "OpenData Best Web Data",
-  "description": "Pay-per-row web data for AI agents: 99 public sites and 172 endpoints (hotels, flights, marketplaces, maps, jobs, property, food delivery, events, reviews) returned as structured JSON rows. Pay per delivered row in USDC over x402 on Solana, Base, Polygon, Arbitrum, Monad or World Chain; empty results, errors and timeouts are not charged. Also available as tools over a stateless MCP server.",
+  "name": "OpenData Shop Web Data",
+  "description": "Pay-per-row web data for AI agents: 170 public sites and 298 endpoints (hotels, flights, marketplaces, maps, jobs, property, food delivery, events, reviews) returned as structured JSON rows. Pay per delivered row in USDC over x402 on Solana, Base, Polygon, Arbitrum, Monad or World Chain; empty results, errors and timeouts are not charged. Also available as tools over a stateless MCP server.",
   "image": "https://raw.githubusercontent.com/kaneliu120/opendata-x402-mcp/main/agent/logo.png",
   "services": [
     {

@@ -9,9 +9,11 @@ Pay-per-delivered-row structured web intelligence for AI agents and developers o
 
 No accounts, no API keys, no monthly subscriptions, and **zero charge on empty results or errors**.
 
+> **Superseded:** the current catalog (170 sources, 298 paid endpoints), the per-directory MCP URLs and a tested payment example now live in [opendata-best-web-data-mcp](https://github.com/kaneliu120/opendata-best-web-data-mcp) ([How to pay](https://github.com/kaneliu120/opendata-best-web-data-mcp#how-to-pay)). The numbers and tables in this repository are an older snapshot.
+
 - **OpenData Shop (catalog, samples, account)**: [https://shop.opendata.best](https://shop.opendata.best)
 - **Gateway & Interactive Docs**: [https://x402.opendata.best](https://x402.opendata.best)
-- **Full Catalog (99 Public Sources / 172 Endpoints / 15 Categories)**: [CATALOG.md](CATALOG.md)
+- **Current Catalog (170 Sources / 298 Paid Endpoints)**: [opendata-best-web-data-mcp](https://github.com/kaneliu120/opendata-best-web-data-mcp#catalog) · older snapshot (99 sources / 172 endpoints): [CATALOG.md](CATALOG.md)
 - **Glama Verified Connector**: [best.opendata.x402/web-intelligence](https://glama.ai/mcp/connectors/best.opendata.x402/web-intelligence)
 - **Machine-Readable Discovery**: [`/.well-known/x402`](https://x402.opendata.best/.well-known/x402) · [`/llms.txt`](https://x402.opendata.best/llms.txt) · [`/openapi.json`](https://x402.opendata.best/openapi.json)
 
@@ -32,7 +34,7 @@ No accounts, no API keys, no monthly subscriptions, and **zero charge on empty r
 
 ## Public Data Catalog Overview (15 Categories)
 
-Pricing is denominated in USDC and is the same on every supported network. See [CATALOG.md](CATALOG.md) for all **99 public sources and 172 endpoints** with exact REST paths, MCP tool names, and OpenAPI links.
+Pricing is denominated in USDC and is the same on every supported network. The live server has 170 sources and 298 paid endpoints; see [opendata-best-web-data-mcp](https://github.com/kaneliu120/opendata-best-web-data-mcp#catalog). [CATALOG.md](CATALOG.md) is an older snapshot of 99 sources and 172 endpoints with exact REST paths, MCP tool names, and OpenAPI links.
 
 | Category | Public Sources | Endpoints | Price / Row | Representative Sources |
 |---|---:|---:|---|---|
