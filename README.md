@@ -5,15 +5,15 @@
 [![MCP: 2026-07-28 & 2025-06-18](https://img.shields.io/badge/MCP-Streamable%20HTTP-10B981.svg)](https://x402.opendata.best/mcp)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
-Pay-per-delivered-row structured web intelligence for AI agents and developers over **HTTP (`x402 v2`, USDC on Base, Solana, Polygon, Arbitrum, Monad and World Chain)** and **Remote MCP (Stateless Streamable HTTP)**.
+Pay-per-delivered-row structured web intelligence for AI agents and developers over **HTTP (`x402 v2`, USDC on Base, Solana, Polygon, Arbitrum, Monad, World Chain and Incentiv; MPP also accepted)** and **Remote MCP (Stateless Streamable HTTP)**.
 
 No accounts, no API keys, no monthly subscriptions, and **zero charge on empty results or errors**.
 
-> **Superseded:** the current catalog (240+ sources, 475+ paid endpoints), the per-directory MCP URLs and a tested payment example now live in [opendata-best-web-data-mcp](https://github.com/kaneliu120/opendata-best-web-data-mcp) ([How to pay](https://github.com/kaneliu120/opendata-best-web-data-mcp#how-to-pay)). The numbers and tables in this repository are an older snapshot.
+> **Superseded:** the current catalog, the per-directory MCP URLs and a tested payment example now live in [opendata-best-web-data-mcp](https://github.com/kaneliu120/opendata-best-web-data-mcp) ([How to pay](https://github.com/kaneliu120/opendata-best-web-data-mcp#how-to-pay)). The numbers and tables in this repository are an older snapshot.
 
 - **OpenData Shop (catalog, samples, account)**: [https://shop.opendata.best](https://shop.opendata.best)
 - **Gateway & Interactive Docs**: [https://x402.opendata.best](https://x402.opendata.best)
-- **Current Catalog (170 Sources / 298 Paid Endpoints)**: [opendata-best-web-data-mcp](https://github.com/kaneliu120/opendata-best-web-data-mcp#catalog) · older snapshot (99 sources / 475+ endpoints): [CATALOG.md](CATALOG.md)
+- **Current Catalog**: [opendata-best-web-data-mcp](https://github.com/kaneliu120/opendata-best-web-data-mcp#catalog) · older snapshot: [CATALOG.md](CATALOG.md)
 - **Glama Verified Connector**: [best.opendata.x402/web-intelligence](https://glama.ai/mcp/connectors/best.opendata.x402/web-intelligence)
 - **Machine-Readable Discovery**: [`/.well-known/x402`](https://x402.opendata.best/.well-known/x402) · [`/llms.txt`](https://x402.opendata.best/llms.txt) · [`/openapi.json`](https://x402.opendata.best/openapi.json)
 
@@ -23,8 +23,8 @@ No accounts, no API keys, no monthly subscriptions, and **zero charge on empty r
 
 | Feature | Details |
 |---|---|
-| **Pay-per-delivered-row (`upto`)** | Authorizes a maximum budget via Permit2 and settles **only for rows actually returned** (`$0.0020–$0.0050` USDC/row on Base `eip155:8453`). Also supports fixed-quote `exact` (EIP-3009). |
-| **Six settlement networks** | The same 402 quote offers USDC on Base, Polygon, Arbitrum, Monad and World Chain (`exact` and `upto`) and Solana mainnet (`exact`), all settled through the Coinbase CDP facilitator. |
+| **Pay-per-delivered-row (`upto`)** | Authorizes a maximum budget via Permit2 and settles **only for rows actually returned** (the USDC row price is quoted in the 402 response). Also supports fixed-quote `exact` (EIP-3009). |
+| **Seven settlement networks plus MPP** | The same 402 quote offers USDC on Base, Polygon, Arbitrum, Monad, World Chain and Incentiv (EVM) and Solana mainnet. The live list is in [`/.well-known/x402`](https://x402.opendata.best/.well-known/x402). The HTTP API also accepts MPP (Machine Payments Protocol). |
 | **Zero-risk error guarantee** | Empty results (`404 no_results`), invalid parameters (`422`), upstream errors (`502`), and timeouts (`504`) are **never charged** (`"charged": false`). |
 | **Dual-generation Stateless MCP** | Supports both MCP `2026-07-28` (`server/discover`, `Mcp-Method` headers) and legacy `2025-06-18` (`initialize` / `tools/list`) with no sticky session required. |
 | **Site-scoped MCP endpoints** | Connect the full gateway at `/mcp`, or scope to a single source at `/s/{slug}/mcp` (for example `/s/github-com/mcp`) to keep agent tool context small. |
@@ -34,7 +34,7 @@ No accounts, no API keys, no monthly subscriptions, and **zero charge on empty r
 
 ## Public Data Catalog Overview (15 Categories)
 
-Pricing is denominated in USDC and is the same on every supported network. The live server has 240+ sources and 475+ paid endpoints; see [opendata-best-web-data-mcp](https://github.com/kaneliu120/opendata-best-web-data-mcp#catalog). [CATALOG.md](CATALOG.md) is an older snapshot of 99 sources and 475+ endpoints with exact REST paths, MCP tool names, and OpenAPI links.
+Pricing is denominated in USDC and is the same on every supported network. The live tool list and [`/openapi.json`](https://x402.opendata.best/openapi.json) are authoritative for current sources and endpoints; see [opendata-best-web-data-mcp](https://github.com/kaneliu120/opendata-best-web-data-mcp#catalog). [CATALOG.md](CATALOG.md) is an older snapshot with exact REST paths, MCP tool names, and OpenAPI links.
 
 | Category | Public Sources | Endpoints | Price / Row | Representative Sources |
 |---|---:|---:|---|---|
