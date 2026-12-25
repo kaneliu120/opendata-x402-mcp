@@ -266,7 +266,7 @@ EVM_PRIVATE_KEY=0x... python3 examples/scenarios/ai_research_radar.py --topic "x
 
 | HTTP Status | Meaning | Charged? |
 |---|---|---|
-| `200 OK` | Delivered `>= 1` rows | **Yes** (`upto`: actual delivered rows; `exact`: quoted amount) |
+| `200 OK` | Delivered `>= 1` rows | **Yes** (`upto`: actual delivered rows; `exact`: quoted amount, or nothing if the run stops early with fewer rows than quoted) |
 | `402 Payment Required` | Missing/invalid payment header or settlement rejected | **No** (`"charged": false`) |
 | `404 Not Found` (`no_results`) | Query succeeded but returned 0 rows | **No** (`"charged": false`) |
 | `422 Unprocessable Entity` | Invalid input parameter | **No** (`"charged": false`) |
